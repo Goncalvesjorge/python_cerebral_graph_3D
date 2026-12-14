@@ -21,7 +21,7 @@ O navegador precisa de internet na primeira abertura, pois a visualização 3D c
 
 - Arrastar: gira o cérebro
 - Scroll: aproxima/afasta
-- Clique em um nó: abre explicação e aproxima a câmera
+- Clique em um nó: abre explicação e aproxima a câmera;
 - Busca: digite um conceito e pressione Enter
 - Foco: mostra apenas o conceito selecionado e seus vizinhos
 - Malha neural: liga/desliga os pontos decorativos que formam a silhueta cerebral
